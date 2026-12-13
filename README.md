@@ -55,7 +55,3 @@ worked-example/            The same templates, filled in for DespiTech
 - NIST released a **draft update, SI RMF 2.0, on 9 December 2026**, with public comments open until 8 February 2027. The four core functions are retained. The details may change when it is finalised, so always check [nist.gov](https://www.nist.gov/itl/ai-risk-management-framework) for the current version.
 - All numbers, thresholds and people in the worked example are **illustrative**.
 - Check legal obligations (GDPR, EU AI Act and others) with your own legal and data-protection teams.
-
-## License
-
-MIT, see `LICENSE`.
